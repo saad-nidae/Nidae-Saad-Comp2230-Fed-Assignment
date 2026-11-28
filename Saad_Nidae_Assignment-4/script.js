@@ -88,3 +88,4 @@ async function handleSearch(event) {
     button.disabled = false;
   }
 }
+form. addEventListener("submit", handleSearch);
