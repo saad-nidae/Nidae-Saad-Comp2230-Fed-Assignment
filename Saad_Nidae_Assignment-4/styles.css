@@ -51,5 +51,29 @@ input:focus-visible, button:focus-visible {
   outline: 3px solid #f2a900;
   outline-offset: 2px;
 }
-#status { min-height: 1.5rem; margin: .5rem 0 1rem; }
-#status.error { color: #a40000; font-weight: 600; }
+#status { 
+  min-height: 1.5rem; margin: .5rem 0 1rem; 
+}
+#status.error {
+   color: #a40000; font-weight: 600; 
+}
+.table-wrap {
+   overflow-x: auto; 
+}
+table {
+   width: 100%; border-collapse: collapse; 
+}
+caption {
+   text-align: left; font-weight: 600; padding-bottom: .5rem; 
+}
+th, td {
+   padding: .6rem .75rem; text-align: left; 
+   border-bottom: 1px solid var(--border); 
+}
+thead th {
+   background: var(--light); position: sticky; top: 0; 
+}
+tbody tr:nth-child(even) {
+   background: #f9fbfc; 
+}
+footer { text-align: center; padding: 1.5rem; font-size: .85rem; color: #55656f; }
